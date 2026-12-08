@@ -17,7 +17,6 @@ I'm a university student passionate about technology, building personal projects
 
 * **Currently building:** Personal web applications, Android experiments, and software tools to turn theory into real-world practice.
 * **Tech focus:** Learning modern Android development with Kotlin while strengthening my overall programming and software foundations.
-* **Off the keyboard:** Disciplined strength training (*Heavy Duty* mindset), watching anime, and coding with Quevedo playing in the background.
 
 ---
 
